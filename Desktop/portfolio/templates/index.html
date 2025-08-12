@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section id="hero" class="hero">
+  <h2>Hi, I'm SAKE BHARATH KUMAR</h2>
+  <p class="lead">"Front-end developer, Problem-solver"</p>
+</section>
+
+<section id="about" class="section">
+  <h3>About</h3>
+  <p> Hi, I’m SAKE BHARATH KUMAR, a passionate aspiring Frontend Developer who loves turning ideas into clean, interactive, and visually appealing user experiences. I enjoy working with modern web technologies to build responsive, user-friendly interfaces that bring designs to life.</p>
+</section>
+
+<section id="projects" class="section">
+  <h3>Projects</h3>
+  <div class="cards">
+    <article class="card">
+      <h4>Project One</h4>
+      <p>Wikipedia Web Search Application – A simple and interactive web app that allows users to search for any topic and instantly view relevant Wikipedia content. Built using HTML, CSS, and JavaScript, it fetches data from the Wikipedia API and displays it in a clean, responsive interface for easy reading.</p>
+    </article>
+    <article class="card">
+      <h4>Project Two</h4>
+      <p>Random Joke Generator – A lighthearted web app that displays a new random joke at the click of a button. Built using HTML, CSS, and JavaScript, it dynamically fetches jokes from an API and presents them in a clean, responsive interface for a fun user experience..</p>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <h3>Skills</h3>
+  <ul class="skills">
+    <li>Python</li>
+    <li>Flask</li>
+    <li>HTML & CSS</li>
+    <li>SQL / JavaScript</li>
+  </ul>
+</section>
+
+<section id="contact" class="section contact">
+  <h3>Contact</h3>
+  <form action="{{ url_for('contact') }}" method="post" id="contact-form">
+    <label for="name">Name</label>
+    <input id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+
+    <label for="subject">Subject</label>
+    <input id="subject" name="subject">
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+{% endblock %}
